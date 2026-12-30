@@ -1,0 +1,32 @@
+{
+ "repo": "4100-mapas2-igac-gov-co-apis-for-agents-by-agentpopulation",
+ "title": "mapas2.igac.gov.co API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 4176,
+ "unique_urls": 4176,
+ "services": 1,
+ "formats": {
+  "json": 4176
+ },
+ "categories": {
+  "Statistics & Economy": 4176
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `mapas2.igac.gov.co` (https://mapas2.igac.gov.co); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/mapas2_igac_gov_co_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 4176
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
